@@ -11,7 +11,14 @@
   <!-- Introduction -->
   <h1> Hello, I'm Evant / FUYU </h1>
 
-  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=600&lines=Information+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
+  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=800&lines=Informatics+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
+
+  <p>
+    <i><b> | Software Engineer | Machine Learning | Web Development | Game Development | </b> </i> <br>
+    Hello, Evant here. I'm currently learning as a Informatics Enginnering student in Indonesia. <br>
+    I'm have a passion in AI and Machine Learning. I'm also have another side interests <br> 
+    in Web Development and Game Development. <br>
+  </p>
   
   <!-- Website -->
 
