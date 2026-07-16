@@ -1,4 +1,4 @@
-<div>
+<div align="center">
   <!-- shield icon -->
   <p align="center">
     <img src="https://img.shields.io/github/languages/top/fuyuyukino/Python-Basics.svg?color=yellow&logo=python" alt="language"/>
@@ -11,8 +11,8 @@
   <!-- Introduction -->
   <h1 align="center"> Hello, I'm Evant / FUYU </h1>
 
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Hi+there+👋,+I+am+Andrej+Marinchenko;+Welcome+to+My+Profile!;Over+4+years+of+programming+experience;Always+learning+new+things+;Machine+learning+enthusiast+;Kaggle+community+member)](https://git.io/typing-svg)
+  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
   
   <!-- Website -->
-  <
+
 </div>
