@@ -11,7 +11,7 @@
   <!-- Introduction -->
   <h1 align="center"> Hello, I'm Evant / FUYU </h1>
 
-  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
+  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Information+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
   
   <!-- Website -->
 
