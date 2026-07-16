@@ -1,6 +1,6 @@
-<div align="center">
+<div>
   <!-- shield icon -->
-  <p align="center">
+  <p>
     <img src="https://img.shields.io/github/languages/top/fuyuyukino/Python-Basics.svg?color=yellow&logo=python" alt="language"/>
     <img src="https://visitor-badge.laobi.icu/badge?page_id=fuyuyukino.fuyuyukino" alt="visitors"/>
     <a href="https://github.com/fuyuyukino/fuyuyukino/graphs/contributors"><img src="https://img.shields.io/github/contributors/fuyuyukino/fuyuyukino?color=green"></a>
@@ -9,10 +9,15 @@
   </p>
 
   <!-- Introduction -->
-  <h1 align="center"> Hello, I'm Evant / FUYU </h1>
+  <h1> Hello, I'm Evant / FUYU </h1>
 
-  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Information+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
+  <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=600&lines=Information+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
   
   <!-- Website -->
 
+  <!-- Image Icon -->
+  <div>
+    <h2> Language & Tools </h2>
+    <img src='https://skillicons.dev/icons?i=python,mysql,c,html,css,linux,arch,bash,git,github,vscode,figma,ai&perline=15'>
+  </div>
 </div>
