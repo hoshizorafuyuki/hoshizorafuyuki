@@ -21,7 +21,13 @@
   </p>
   
   <!-- Website -->
-
+  <div>
+    <h2> Contact Me </h2>
+    <p>
+      For businness purpose or just want to know me. Here is my contacts :
+    </p>
+  </div>
+  
   <!-- Image Icon -->
   <div>
     <h2> Language & Tools </h2>
