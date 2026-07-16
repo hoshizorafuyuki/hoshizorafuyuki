@@ -19,18 +19,24 @@
     I'm have a passion in AI and Machine Learning. I'm also have another side interests <br> 
     in Web Development and Game Development. <br>
   </p>
-  
+
+ <!-- Image Icon -->
+ <div>
+    <h2> Language & Tools </h2>
+    <img src='https://skillicons.dev/icons?i=python,mysql,c,html,css,linux,arch,bash,git,github,vscode,figma,ai&perline=15'>
+  </div>
+</div>
+
   <!-- Website -->
   <div>
     <h2> Contact Me </h2>
     <p>
       For businness purpose or just want to know me. Here is my contacts :
     </p>
+    <a href="fuyuyukino1@gmail.com"><img src="https://img.shields.io/badge/Email%20-%20%23FF3F00?style=for-the-badge&logo=google&logoColor=white" alt="email">
+    <a href="https://instagram.com/fuyuyukino_"><img src="https://img.shields.io/badge/Instagram%20-%20%23660033?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram">
   </div>
-  
-  <!-- Image Icon -->
-  <div>
-    <h2> Language & Tools </h2>
-    <img src='https://skillicons.dev/icons?i=python,mysql,c,html,css,linux,arch,bash,git,github,vscode,figma,ai&perline=15'>
-  </div>
-</div>
+
+ <!-- Github Analytics -->
+
+ </div>
