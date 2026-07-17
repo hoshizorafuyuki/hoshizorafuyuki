@@ -31,7 +31,7 @@
   <div>
     <h2> Contact Me </h2>
     <p>
-      For businness purpose or just want to know me. Here is my contacts :
+      For businness purpose or just want to know me. Here are my contacts :
     </p>
     <a href="fuyuyukino1@gmail.com"><img src="https://img.shields.io/badge/Email%20-%20%23FF3F00?style=for-the-badge&logo=google&logoColor=white" alt="email">
     <a href="https://instagram.com/fuyuyukino_"><img src="https://img.shields.io/badge/Instagram%20-%20%23660033?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram">
