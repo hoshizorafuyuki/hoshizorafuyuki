@@ -2,7 +2,6 @@
   
   <!-- shield icon -->
   <p>
-    <img src="https://img.shields.io/github/languages/top/fuyuyukino/Python-Basics.svg?color=yellow&logo=python" alt="language"/>
     <img src="https://visitor-badge.laobi.icu/badge?page_id=fuyuyukino.fuyuyukino" alt="visitors"/>
     <a href="https://github.com/fuyuyukino/fuyuyukino/graphs/contributors"><img src="https://img.shields.io/github/contributors/fuyuyukino/fuyuyukino?color=green"></a>
     <a href="https://github.com/fuyuyukino/fuyuyukino/stargazers"><img src="https://img.shields.io/github/stars/fuyuyukino/fuyuyukino.svg?logo=github"></a>
@@ -24,6 +23,18 @@
  <!-- Image Icon -->
   <div>
     <h2> Language & Tools </h2>
+    <table>
+      <tr>
+        <td>AI & Machine Learning</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Web Development</td>
+      </tr>
+      <tr>
+        <td>Tools & DevOps</td>
+      </tr>
+    </table>
     <img src='https://skillicons.dev/icons?i=python,mysql,c,html,css,linux,arch,bash,git,github,vscode,figma,ai&perline=15'>
   </div>
 
