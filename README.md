@@ -26,16 +26,25 @@
     <table>
       <tr>
         <td>AI & Machine Learning</td>
-        <td></td>
+        <td><img src='https://skillicons.dev/icons?i=python&perline=7'>
+</td>
       </tr>
       <tr>
         <td>Web Development</td>
+        <td><img src='https://skillicons.dev/icons?i=html,css,bootstrap,sass&perline=7'>
+</td>
+      </tr>
+      <tr>
+        <td>Database</td>
+        <td><img src='https://skillicons.dev/icons?i=mysql,sqlite&perline=15'>
+</td>
       </tr>
       <tr>
         <td>Tools & DevOps</td>
+        <td><img src='https://skillicons.dev/icons?i=linux,bash,git,github,vscode&perline=7'>
+</td>
       </tr>
     </table>
-    <img src='https://skillicons.dev/icons?i=python,mysql,c,html,css,linux,arch,bash,git,github,vscode,figma,ai&perline=15'>
   </div>
 
   <!-- Website -->
