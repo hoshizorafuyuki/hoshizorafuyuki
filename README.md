@@ -13,10 +13,9 @@
     <h1> Hello, I'm FUYU </h1>
     <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=800&lines=Informatics+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
     <p>
-      <i><b> | Software Engineer | Machine Learning | Web Development | Game Development | </b> </i> <br>
-      Hello, FUYU here. <br>
-      I'm have a passion in AI and Machine Learning. I'm also have another side interests <br> 
-      in Web Development and Game Development. <br>
+      <i><b> | Software Engineer | Machine Learning | Web Development | App Development | </b> </i> <br>
+      Hello, FUYU here. I have passions in AI and Machine Learning. <br> I also have another side interests
+      in Web Development and App Development. <br>
     </p>
   </div>
 
