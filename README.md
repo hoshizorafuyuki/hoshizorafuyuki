@@ -19,33 +19,6 @@
     </p>
   </div>
 
- <!-- Image Icon -->
-  <div>
-    <h2> Language & Tools </h2>
-    <table>
-      <tr>
-        <td>AI & Machine Learning</td>
-        <td><img src='https://skillicons.dev/icons?i=python&perline=7'>
-</td>
-      </tr>
-      <tr>
-        <td>Web Development</td>
-        <td><img src='https://skillicons.dev/icons?i=html,css,bootstrap,sass&perline=7'>
-</td>
-      </tr>
-      <tr>
-        <td>Database</td>
-        <td><img src='https://skillicons.dev/icons?i=mysql,sqlite&perline=15'>
-</td>
-      </tr>
-      <tr>
-        <td>Tools & DevOps</td>
-        <td><img src='https://skillicons.dev/icons?i=linux,bash,git,github,vscode&perline=7'>
-</td>
-      </tr>
-    </table>
-  </div>
-
   <!-- Website -->
   <div>
     <h2> Contact Me </h2>
