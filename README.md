@@ -11,7 +11,7 @@
   <!-- Introduction -->
   <div>
     <h1> Hello, I'm FUYU </h1>
-    <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=800&lines=Informatics+Engineering+Student;Beginner+Software+Engineer;Interested+In+Machine+Learning' alt='Typing text'>
+    <img src='https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=false&vCenter=false&width=800&lines=Informatics+Engineering+Student;Beginner+Software+Engineer;Interested+In+Cyber+Security' alt='Typing text'>
     <p>
       <i><b> | Software Engineer and Cyber Security | </b> </i> <br>
       Hello, FUYU here. I have passions in Cyber Security and Embedded Software. <br> I also have another side interests
